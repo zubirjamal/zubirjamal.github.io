@@ -73,7 +73,7 @@ Because smart home automations don't always have to be about electricity bills a
 
 ## How to Install These
 
-Most of these are available as Custom Components via the Home Assistant Community Store (HACS). You don't need to be a developer to use them; you just need to be a DIYer who knows how to add a GitHub repository to your setup.
+Most of these are available as Custom Components via the Home Assistant Marketplace. You don't need to be a developer to use them; you just need to be a DIYer who knows how to add a GitHub repository to your setup.
 
 ## Join the Community
 
