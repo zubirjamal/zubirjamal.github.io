@@ -2,7 +2,7 @@
 title: "The WhatsApp-First Smart Home: Solving the Wife Acceptance Factor (WAF) 📱🏠"
 description: "Why my family never opens the Home Assistant app, and how a self-hosted WhatsApp bot saved my smart home from extinction."
 date: 2026-11-29 00:30:00 +0800
-categories: [Smart Home, Home Assistant]
+categories: [Home Assistant]
 tags: [smarthome, homeassistant, whatsapp, ux, homelab, evolution-api, automation, waf]
 mermaid: true
 author: zubirjamal
