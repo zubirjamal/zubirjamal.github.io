@@ -24,6 +24,7 @@ Energy and utility monitoring is a hobby for some, but in Malaysia, it's about m
 * **[myTNB Smart Meter](https://github.com/feiming/homeassistant-MyTNB) (by Fei Ming):** Directly connects to your TNB smart meter account to pull 30-minute interval energy usage and daily costs straight into Home Assistant.
 * **[Air Selangor](https://github.com/zubir2k/homeassistant-airselangor) (by Zubir Jamal):** Track your water bills, usage history, outstanding balance, payment records, and scheduled/unscheduled water disruption notices for all accounts linked to your Air Selangor login.
 * **[PAIP - Air Pahang](https://github.com/zubir2k/homeassistant-paip) (by Zubir Jamal):** For households in Pahang, monitor your Pengurusan Air Pahang Berhad accounts, meter usage, and bills without needing to log into external portals.
+* **[IWK - Indah Water](https://github.com/zubir2k/homeassistant-iwk) (by Zubir Jamal):** Connects to your Indah Water Konsortium account to monitor sewerage service bills, outstanding balance, payment history, and view or download billing statements directly in Home Assistant.
 * **[Gas Renew](https://github.com/zubir2k/homeassistant-gasrenew) (by Zubir Jamal):** Never get caught halfway frying chicken with an empty cooking gas cylinder! This tracks your LPG cylinder replenishment dates and estimates remaining days so you can order a refill before it runs dry.
 * **[SPFM - Sunway Property Facility Management](https://github.com/zubir2k/homeassistant-spfm) (by Zubir Jamal):** For residents and owners in Sunway-managed properties, this connects to the SPFM Selfcare portal to track maintenance fees, sinking funds, and billing statements.
 * **[SAJ Monitor](https://github.com/LowKey88/SAJMonitor) (by Hisyam Nasir):** For those running SAJ Solar Inverters, this integration pulls your PV generation and battery levels directly into your HA dashboard.
@@ -46,8 +47,11 @@ Local hardware and tailored UI cards for typical Malaysian household gear.
 A home should reflect the routines and well-being of the people living in it.
 * **[eSolat Takwim](https://github.com/zubir2k/homeassistant-esolattakwim) (by Zubir Jamal):** Pulls precise prayer times and Islamic Hijri dates based on JAKIM data for your home zone. You can use these to automate "Silent Mode" on your smart speakers or adjust lighting for prayer times.
 * **[eSolat GPS](https://github.com/zubir2k/homeassistant-esolatgps) (by Zubir Jamal):** While eSolat Takwim is tuned for your static home zone, eSolat GPS dynamically calculates JAKIM prayer times based on your live GPS location (`person` or `device_tracker`). Perfect for commuters, travelers, and balik-kampung road trips across state borders.
+* **[Jejak Masjid](https://github.com/zubir2k/homeassistant-jejakmasjid) (by Zubir Jamal):** Track and discover nearby masjid, surau, and madrasah across Malaysia for every family member using live GPS and for your Home zone. Displays real-time distances, bearing directions, and facility types.
 * **[MySolat](https://github.com/mysolat/homeassistant) (by Khairi Adnan):** Another prayer time integration based on JAKIM with built-in controls like audio selection and volume.
 * **[Daily Hadith](https://github.com/zubir2k/homeassistant-dailyhadith) (by Zubir Jamal):** Brings a touch of mindfulness to your morning by displaying daily authentic hadiths from Sunnah.com (in Malay and English) on your smart screens or wall dashboards.
+* **[Mutiara Hadith](https://github.com/zubir2k/homeassistant-mutiarahadith) (by Zubir Jamal):** Delivers authentic daily hadiths and Islamic reflections curated directly from Jabatan Kemajuan Islam Malaysia (JAKIM), alongside Daily Hadith.
+* **[Cari Pasar Malam](https://github.com/zubir2k/homeassistant-caripasarmalam) (by Zubir Jamal):** What’s a Malaysian neighborhood without a pasar malam? Connects to the Cari Pasar Malam directory to locate nearby night markets across Malaysia based on day of the week, GPS location, or your Home zone. Easily automate reminders for where the nearest food stalls are tonight!
 * **[Intervals.icu](https://github.com/salihinsaealal/intervals-homeassistant) (by Cikgu Salihin):** Seamlessly pulls your endurance fitness and athletic training analytics (fitness load, fatigue, form) from Intervals.icu into Home Assistant.
 * **[Xert](https://github.com/salihinsaealal/xert-homeassistant) (by Cikgu Salihin):** Brings adaptive training advisor metrics, threshold power, and workout data from Xert into your smart home dashboard.
 
@@ -61,10 +65,11 @@ Local environmental data and localized automation give your home actionable cont
 * **[HA AI Cost Meter](https://github.com/kucau0901/ha-ai-cost-meter) (by Dr Yusri Salleh):** Exact provider-reported AI token usage and shadow cost metering for LLM integrations running inside Home Assistant.
 * **[Plate Recognizer](https://github.com/zubir2k/homeassistant-platerecognizer) (by Zubir Jamal):** License plate recognition (ALPR/ANPR) using camera snapshots. Seamlessly automate autogate triggers for family cars and log visitor vehicle arrivals.
 
-### 6. Hardware Hacks & Just for Fun 🧸
+### 6. Hardware Hacks, Dev Utilities & Just for Fun 🧸🛠️
 
 Because smart home automations don't always have to be about electricity bills and utility meters!
 * **[Furby Connect](https://github.com/zubir2k/homeassistant-furbyconnect) (by Zubir Jamal):** Brought your dusty 2016 Hasbro Furby Connect out of storage and into Home Assistant via Bluetooth Low Energy (BLE). Control reactions, sounds, and make it speak or react to your home automations.
+* **[Dummy Device Tracker](https://github.com/zubir2k/homeassistant-dummytracker) (by Zubir Jamal):** Creates virtual `device_tracker` entities with customizable GPS coordinates inside Home Assistant. Born out of testing eSolatGPS, this is handy for testing geofencing automations or pinning fixed locations without needing extra physical devices.
 
 ## How to Install These
 
