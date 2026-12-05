@@ -5,10 +5,11 @@ categories: [Reflection]
 tags: [taqwa, tazkirah]
 ---
 
-![alisra-27](https://github.com/user-attachments/assets/15ec497f-cb53-493c-8479-5a758e16220a)
-
-> Maksudnya : ” Sesungguhnya orang-orang yang boros (membazir) itu adalah saudara-saudara Syaitan, sedang Syaitan itu pula adalah makhluk yang sangat kufur kepada Tuhannya. ”   
-(Surah Al-Isra’ : 27)
+{% include quran.html
+  arabic="إِنَّ الْمُبَذِّرِينَ كَانُوا إِخْوَانَ الشَّيَاطِينِ ۖ وَكَانَ الشَّيْطَانُ لِرَبِّهِ كَفُورًا"
+  translation="Maksudnya : ” Sesungguhnya orang-orang yang boros (membazir) itu adalah saudara-saudara Syaitan, sedang Syaitan itu pula adalah makhluk yang sangat kufur kepada Tuhannya. ”"
+  ref="Surah Al-Isra’ : 27"
+%}
 
 Keterangan :
 
