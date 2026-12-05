@@ -5,7 +5,7 @@ categories: [Reflection]
 tags: [taqwa, tazkirah]
 ---
 
-![](https://i0.wp.com/c00022506.cdn1.cloudfiles.rackspacecloud.com/17_27.png?w=625)
+![alisra-27](https://github.com/user-attachments/assets/15ec497f-cb53-493c-8479-5a758e16220a)
 
 > Maksudnya : ” Sesungguhnya orang-orang yang boros (membazir) itu adalah saudara-saudara Syaitan, sedang Syaitan itu pula adalah makhluk yang sangat kufur kepada Tuhannya. ”   
 (Surah Al-Isra’ : 27)
