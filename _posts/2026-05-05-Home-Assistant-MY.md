@@ -42,6 +42,7 @@ Bringing Malaysian transport, EV charging, and commuting convenience right to yo
 | <img src="https://cdn.simpleicons.org/github/6e7681" alt="icon" width="20" align="absmiddle" /> **[Proton e.MAS](https://github.com/KaiHongTan/proton-emas-home-assistant)** | Kai Hong Tan | Bridges Proton e.MAS telematics for battery SoC, remaining range, charging status, and climate control |
 | <img src="https://raw.githubusercontent.com/jimmy93/protonlink-ha/main/custom_components/protonlink/brand/icon.png" alt="icon" width="20" align="absmiddle" /> **[Proton Link](https://github.com/jimmy93/protonlink-ha)** | Jimmy | Connects Proton vehicles (X50, X70, S70, X90) via Proton Link for status, location, fuel levels, and odometer |
 | <img src="https://raw.githubusercontent.com/zubir2k/homeassistant-rapidbus/main/custom_components/prasarana_bus/brand/icon.png" alt="icon" width="20" align="absmiddle" /> **[Rapid Bus Tracker](https://github.com/zubir2k/homeassistant-rapidbus)** | Zubir Jamal | Live bus positions, route paths, and arrival ETAs for Rapid KL, MRT Feeder, and Rapid Penang via `Data.gov.my` GTFS-RT |
+| <img src="https://raw.githubusercontent.com/zubir2k/homeassistant-protrackgps/main/custom_components/protrack_gps/brand/icon.png" alt="icon" width="20" align="absmiddle" /> **[Protrack GPS](https://github.com/zubir2k/homeassistant-protrackgps)** | Zubir Jamal | Tracks live vehicle/asset locations and status from Protrack 365 GPS trackers inside Home Assistant |
 
 ### 3. Climate & Appliances (Sejukkan Rumah & Basuh Baju)
 
