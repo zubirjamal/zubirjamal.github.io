@@ -95,6 +95,7 @@ Because smart home automations don't always have to be about electricity bills a
 | :--- | :--- | :--- |
 | <img src="https://raw.githubusercontent.com/zubir2k/homeassistant-furbyconnect/main/custom_components/furby_connect/brand/icon.png" alt="icon" width="20" align="absmiddle" /> **[Furby Connect](https://github.com/zubir2k/homeassistant-furbyconnect)** | Zubir Jamal | Brings a 2016 Hasbro Furby Connect into HA via BLE to control reactions, sounds, and speech |
 | <img src="https://raw.githubusercontent.com/zubir2k/homeassistant-dummytracker/main/custom_components/dummy_tracker/brand/icon.png" alt="icon" width="20" align="absmiddle" /> **[Dummy Device Tracker](https://github.com/zubir2k/homeassistant-dummytracker)** | Zubir Jamal | Creates virtual `device_tracker` entities with custom GPS coordinates for testing geofencing or pinning locations |
+| <img src="https://raw.githubusercontent.com/zubir2k/homeassistant-soranix/main/custom_components/soranix/brand/icon.png" alt="icon" width="20" align="absmiddle" /> **[Soranix](https://github.com/zubir2k/homeassistant-soranix)** | Zubir Jamal | Local `media_player` integration for controlling and monitoring the Soranix desktop music player |
 
 ## How to Install These
 
